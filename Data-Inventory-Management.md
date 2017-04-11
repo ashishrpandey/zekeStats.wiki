@@ -3,14 +3,15 @@
 1. www.data.gov.in
 
 ### Category of Data
-1. Agriculture
-2. Economy
-3. Industries
-4. Education
-5. Health
-6. Population
-7. Environment
-8. Employment
+1. Economy
+1. Industries
+1. Education
+1. Health
+1. Population
+1. Employment
 
 ## Design
+### Models
+* Category
+* Datasets
 
