@@ -7,3 +7,6 @@ Our data sources:
 * [Census data 2011](http://www.censusindia.gov.in)
 * [Ministry of Statistics and Programme Implementations](http://mospi.nic.in/data)
 * [NSS Reports](http://mospi.nic.in/download-reports?main_cat=NzIy&cat=All&sub_category=All)
+* [Education Data](http://mospi.nic.in/1-education)
+* [National Data Bank](http://mospi.nic.in/national-data-bank)
+* [Schemes Related Data](http://mospi.nic.in/5-programmesschemes-related-data)
